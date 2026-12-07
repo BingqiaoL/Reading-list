@@ -1,0 +1,26 @@
+short_name,level,market,url,last_venue_check,note
+QuantEvolver,Model,"CSI 300 ETF, crypto",https://arxiv.org/abs/2605.15412,2026-12-07,GRPO on Qwen3-14B for factor discovery
+AlphaDiverse,Model,A-shares,https://arxiv.org/abs/2609.29014,2026-12-07,SFT + joint GRPO planner/realizer
+Trading-R1,Model,US stocks,https://arxiv.org/abs/2509.11420,2026-12-07,SFT + RL curriculum
+Trade-R1,Model,US stocks,https://arxiv.org/abs/2601.03948,2026-12-07,process-level reasoning rewards
+AlphaPilot,Model,A-shares,https://arxiv.org/abs/2610.15488,2026-12-07,multi-turn GRPO tool-using 4B
+RETuning,Model,A-shares,https://arxiv.org/abs/2510.21604,2026-12-07,RL cold-start for movement prediction
+QuantAgent,Memory,A-shares,https://arxiv.org/abs/2402.03755,2026-12-07,two-loop knowledge base
+AlphaMemo,Memory,"CSI 500, S&P 500",https://arxiv.org/abs/2606.20625,2026-12-07,structured search-process memory
+StockMem,Memory,US stocks,https://arxiv.org/abs/2512.02720,2026-12-07,event-reflection memory
+AQuA,Memory,"crypto, US equities",https://arxiv.org/abs/2608.12841,2026-12-07,recursively self-improving research agent
+AutoScientist-Quant,Harness,A-shares,https://arxiv.org/abs/2608.28632,2026-12-07,budgeted search controller
+EvolveTrade,Harness,US stocks,https://arxiv.org/abs/2609.17632,2026-12-07,policy agent rewrites system prompt
+SHARP,Harness,US stocks,https://arxiv.org/abs/2605.06822,2026-12-07,bounded rule rubric with validation gate
+ATLAS,Harness,US stocks,https://arxiv.org/abs/2510.15949,2026-12-07,adaptive OPRO prompt rewriting
+EvoQuant,Harness,"A-shares, BTC",https://arxiv.org/abs/2607.12455,2026-12-07,verifier-gated strategy evolution
+The Self Driving Portfolio,Harness,asset allocation,https://arxiv.org/abs/2604.02279,2026-12-07,meta-agent rewrites agents; no backtest
+ContestTrade,Harness,A-shares,https://arxiv.org/abs/2508.00554,2026-12-07,internal contest budget reallocation
+QuantEvolve,Harness,"US stocks, futures",https://arxiv.org/abs/2510.18569,2026-12-07,quality-diversity strategy evolution
+QuantaAlpha,Data,"CSI 300/500, S&P 500",https://arxiv.org/abs/2602.07085,2026-12-07,trajectory-level mutation/crossover
+AlphaPROBE,Data,A-shares,https://arxiv.org/abs/2602.11917,2026-12-07,lineage-graph retrieval
+CosmosAlpha,Data,A-shares,https://arxiv.org/abs/2611.04555,2026-12-07,multi-relational graph search
+FaVOR,Data,"CSI 500, S&P 500",https://arxiv.org/abs/2608.30192,2026-12-07,hypothesis-conditioned mining
+AlphaSchema,Data,A-shares,https://arxiv.org/abs/2607.26642,2026-12-07,semantic-plan quota selector
+TreEvo,Data,"A-shares, US",https://arxiv.org/abs/2508.16334,2026-12-07,tree-structured evolution
+Auto-Alpha,Data,CSI 1000,https://arxiv.org/abs/2611.25732,2026-12-07,experience library + human admission
