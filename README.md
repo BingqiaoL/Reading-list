@@ -5,6 +5,6 @@
 | Branch | 主题 | 内容 |
 |---|---|---|
 | `rsi` | Recursive Self-Improvement × Finance / Trading | 股票市场 RSI + Trading 顶会论文分层调研（Model / Memory / Harness / Data），预印本追踪表 |
-| `jev` | Jev / Decision Model | 决策模型的开源权重、训练框架（OneJev、Joey-1）、教材与阅读顺序；同步自 BoruiXu/Decision-Model-Study |
+| `jev` | Data Generation RSI（决策模型） | 《让模型自己补数据》调研报告与看板，含参考文献；同步自 BingqiaoL/DM-RSI-Framework 的 gh-pages |
 
 `main` 只放这个索引。
