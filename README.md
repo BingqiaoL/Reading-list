@@ -27,30 +27,30 @@
 
 | # | 论文 | 年份 | 会议 | 引用 | 市场 | 一句话 |
 |---|---|---|---|---|---|---|
-| 1 | [SEP](https://arxiv.org/abs/2402.03659) | 2024 | WWW 主会 | 165 | 美股 | 自反思解释 → SFT + 奖励模型 → PPO 更新 Vicuna-7B |
-| 2 | [FinRL](https://arxiv.org/abs/2011.09607)（非 LLM） | 2020 | NeurIPS 工作坊 | 114 | 美股 | 经典 DRL 交易库，作参照 |
-| 3 | [FLAG-Trader](https://aclanthology.org/2025.findings-acl.716) | 2025 | ACL Findings | 47 | 美股、BTC | 135M 小 LLM 当策略网络，PPO 奖励为 Sharpe 变化 |
-| 4 | [Alpha-R1](https://arxiv.org/abs/2512.23515) | 2025 | NeurIPS 2026 工作坊 | 11 | A 股 | GRPO 训练 Qwen3-8B 按市场状态筛因子 |
-| 5 | [AlphaAgentEvo](https://iclr.cc/virtual/2026/poster/10007685) | 2026 | ICLR | n/a | A 股 | 多轮 GRPO 训练 4B 模型做因子进化 |
-| 6 | [AlphaQuanter](https://aclanthology.org/2026.findings-acl.456/) | 2026 | ACL Findings | n/a | 美股 | 工具编排 + GRPO，奖励为 7 日收益 |
-| 7 | [Structuring News](https://neurips.cc/virtual/2025/132539) | 2025 | NeurIPS 工作坊 | n/a | A 股 | PPO 微调新闻分类器，奖励为 IC |
+| 1 | [SEP](https://arxiv.org/abs/2402.03659) | 2024 | WWW 2024 | 165 | 美股 | 自反思解释 → SFT + 奖励模型 → PPO 更新 Vicuna-7B |
+| 2 | [FinRL](https://arxiv.org/abs/2011.09607)（非 LLM） | 2020 | NeurIPS 2020 Deep Reinforcement Learning Workshop | 114 | 美股 | 经典 DRL 交易库，作参照 |
+| 3 | [FLAG-Trader](https://aclanthology.org/2025.findings-acl.716) | 2025 | Findings of ACL 2025 | 47 | 美股、BTC | 135M 小 LLM 当策略网络，PPO 奖励为 Sharpe 变化 |
+| 4 | [Alpha-R1](https://arxiv.org/abs/2512.23515) | 2025 | NeurIPS 2026 Workshop on SLMs for Agentic Systems | 11 | A 股 | GRPO 训练 Qwen3-8B 按市场状态筛因子 |
+| 5 | [AlphaAgentEvo](https://iclr.cc/virtual/2026/poster/10007685) | 2026 | ICLR 2026 | n/a | A 股 | 多轮 GRPO 训练 4B 模型做因子进化 |
+| 6 | [AlphaQuanter](https://aclanthology.org/2026.findings-acl.456/) | 2026 | Findings of ACL 2026 | n/a | 美股 | 工具编排 + GRPO，奖励为 7 日收益 |
+| 7 | [Structuring News](https://neurips.cc/virtual/2025/132539) | 2025 | NeurIPS 2025 Workshop on Generative AI in Finance | n/a | A 股 | PPO 微调新闻分类器，奖励为 IC |
 
 ### Memory 层
 
 | # | 论文 | 年份 | 会议 | 引用 | 市场 | 一句话 |
 |---|---|---|---|---|---|---|
-| 1 | [FinCon](https://arxiv.org/abs/2407.06567) | 2024 | NeurIPS 主会 | 476 | 美股 | 回合间用 PnL 做"文本梯度"改写投资信念 |
-| 2 | [FinMem](https://arxiv.org/abs/2311.13743) | 2023 | ICLR 2024 工作坊 | 409 | 美股 | 分层记忆 + 反思 + 风险性格切换 |
-| 3 | [HedgeAgents](https://arxiv.org/abs/2502.13165) | 2025 | WWW Companion | 64 | 美股、BTC、外汇 | 三类记忆 + 经验分享会议 |
-| 4 | [QuantAgents](https://aclanthology.org/2025.findings-emnlp.945/) | 2025 | EMNLP Findings | 26 | 美股，实盘 A 股、港股 | 模拟交易结果写入记忆，有实盘 |
-| 5 | [FactorMiner](https://arxiv.org/abs/2602.14670) | 2026 | ICLR 工作坊 | n/a | A 股、crypto | 因子取舍结果蒸馏成推荐 / 禁止方向 |
-| 6 | [FinAgent](https://arxiv.org/abs/2402.18485) | 2024 | KDD | n/a | 美股、ETH | 多模态输入，双层反思写入向量记忆 |
+| 1 | [FinCon](https://arxiv.org/abs/2407.06567) | 2024 | NeurIPS 2024 | 476 | 美股 | 回合间用 PnL 做"文本梯度"改写投资信念 |
+| 2 | [FinMem](https://arxiv.org/abs/2311.13743) | 2023 | ICLR 2024 Workshop on Large Language Models for Agents | 409 | 美股 | 分层记忆 + 反思 + 风险性格切换 |
+| 3 | [HedgeAgents](https://arxiv.org/abs/2502.13165) | 2025 | WWW 2025 Companion | 64 | 美股、BTC、外汇 | 三类记忆 + 经验分享会议 |
+| 4 | [QuantAgents](https://aclanthology.org/2025.findings-emnlp.945/) | 2025 | Findings of EMNLP 2025 | 26 | 美股，实盘 A 股、港股 | 模拟交易结果写入记忆，有实盘 |
+| 5 | [FactorMiner](https://arxiv.org/abs/2602.14670) | 2026 | ICLR 2026 Workshop on Memory for LLM-Based Agentic Systems | n/a | A 股、crypto | 因子取舍结果蒸馏成推荐 / 禁止方向 |
+| 6 | [FinAgent](https://arxiv.org/abs/2402.18485) | 2024 | KDD 2024 | n/a | 美股、ETH | 多模态输入，双层反思写入向量记忆 |
 
 ### Harness 层
 
 | # | 论文 | 年份 | 会议 | 引用 | 市场 | 一句话 |
 |---|---|---|---|---|---|---|
-| 1 | [TiMi](https://arxiv.org/abs/2510.04787) | 2026 | ICLR | 11 | 股指期货、crypto | 反思 agent 把反馈写成线性规划，bot 进化 agent 改写交易代码 |
+| 1 | [TiMi](https://arxiv.org/abs/2510.04787) | 2026 | ICLR 2026 | 11 | 股指期货、crypto | 反思 agent 把反馈写成线性规划，bot 进化 agent 改写交易代码 |
 
 顶会上只此一篇。AutoScientist-Quant、EvolveTrade、SHARP、ATLAS、EvoQuant 等都还是预印本，见 `preprints.csv`。
 
@@ -58,13 +58,13 @@
 
 | # | 论文 | 年份 | 会议 | 引用 | 市场 | 一句话 |
 |---|---|---|---|---|---|---|
-| 1 | [AlphaAgent](https://arxiv.org/abs/2502.16789) | 2025 | KDD | 93 | A 股、美股 | 三个正则项对抗 alpha 衰减 |
-| 2 | [RD-Agent(Q)](https://arxiv.org/abs/2505.15155) | 2025 | NeurIPS D&B | 73 | A 股、美股 | 研究—开发—分析循环，老虎机调度因子臂和模型臂 |
-| 3 | [AlphaForge](https://arxiv.org/abs/2406.18394)（非 LLM） | 2025 | AAAI | 73 | A 股 | 生成器—预测器挖因子，逐日动态组合 |
-| 4 | [CogAlpha](https://aclanthology.org/2026.acl-long.538/) | 2026 | ACL 主会 | n/a | A 股、美股、港股 | 21 个 agent 生成代码式因子，LLM 做变异交叉 |
-| 5 | [Alpha Jungle](https://arxiv.org/abs/2505.11122) | 2026 | AAAI | n/a | A 股 | MCTS 搜索公式，LLM 针对最弱维度改进 |
-| 6 | [AlphaSAGE](https://arxiv.org/abs/2509.25055)（非 LLM） | 2026 | ICLR | n/a | A 股、美股 | GFlowNet 生成公式，奖励含新颖性 |
-| 7 | [FAMA](https://aclanthology.org/2024.findings-acl.233.pdf) | 2024 | ACL Findings | n/a | 美股 | 经验链：RankIC 更高的因子才接入 |
+| 1 | [AlphaAgent](https://arxiv.org/abs/2502.16789) | 2025 | KDD 2025 | 93 | A 股、美股 | 三个正则项对抗 alpha 衰减 |
+| 2 | [RD-Agent(Q)](https://arxiv.org/abs/2505.15155) | 2025 | NeurIPS 2025 Datasets & Benchmarks Track | 73 | A 股、美股 | 研究—开发—分析循环，老虎机调度因子臂和模型臂 |
+| 3 | [AlphaForge](https://arxiv.org/abs/2406.18394)（非 LLM） | 2025 | AAAI 2025 | 73 | A 股 | 生成器—预测器挖因子，逐日动态组合 |
+| 4 | [CogAlpha](https://aclanthology.org/2026.acl-long.538/) | 2026 | ACL 2026 | n/a | A 股、美股、港股 | 21 个 agent 生成代码式因子，LLM 做变异交叉 |
+| 5 | [Alpha Jungle](https://arxiv.org/abs/2505.11122) | 2026 | AAAI 2026 | n/a | A 股 | MCTS 搜索公式，LLM 针对最弱维度改进 |
+| 6 | [AlphaSAGE](https://arxiv.org/abs/2509.25055)（非 LLM） | 2026 | ICLR 2026 | n/a | A 股、美股 | GFlowNet 生成公式，奖励含新颖性 |
+| 7 | [FAMA](https://aclanthology.org/2024.findings-acl.233.pdf) | 2024 | Findings of ACL 2024 | n/a | 美股 | 经验链：RankIC 更高的因子才接入 |
 
 引用数来自 alphaXiv / Emergent Mind（2026-12-07），与 Google Scholar 可能有出入，只看量级。
 
